@@ -52,7 +52,7 @@ Opens a short example as a new file in the project. There are 21, one per concep
 
 ### Examples
 
-Opens a ready-made program as a new file. There are 21, like Liftoff, Race start lights and Traffic light, plus songs: Sapphire Sky, Oh! Susanna, Malagueña, Mo Li Hua, Sakura Sakura and the opening of Asa Branca.
+Opens a ready-made program as a new file. There are 22, like Mini RPG, Liftoff and Race start lights, plus songs: Sapphire Sky, Oh! Susanna, Malagueña, Mo Li Hua, Sakura Sakura and the opening of Asa Branca.
 
 ![The Examples menu open, with the ready-made programs](images/menu-examples.png)
 
@@ -94,6 +94,12 @@ To turn them off, use the **Smart suggestions** switch.
 The output is a terminal. When the program asks for something, the **Type here and press Enter** field appears right below it. What you type goes to the program.
 
 When it ends, the output shows `Script finished in ... seconds`. Running again clears the output.
+
+### Program area
+
+The output is also where a program hears the keyboard: click it, or reach it with <kbd>Tab</kbd>, and the keys go to the program. Click anywhere else and they stop. See [Keyboard](Language-Guide#keyboard).
+
+The button in its top right corner **maximizes** the program area over the whole screen, with a larger font, which is good for games and animations. The same button minimizes it.
 
 ## Variables
 

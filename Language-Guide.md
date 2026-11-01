@@ -2,7 +2,7 @@
 
 A reference for every command, with the real output of each example. The examples are in English. To see the same command in other languages, use [[Commands by language|Commands-by-Language]].
 
-**On this page:** [General rules](#general-rules) · [Show on screen](#show-on-screen) · [Variables and values](#variables-and-values) · [Math](#math) · [Text](#text) · [Ask the user](#ask-the-user) · [Conditions](#conditions) · [Loops](#loops) · [Lists](#lists) · [Functions](#functions) · [Files](#files) · [Import another file](#import-another-file) · [Handle errors](#handle-errors) · [Time and music](#time-and-music) · [Stop and clear](#stop-and-clear)
+**On this page:** [General rules](#general-rules) · [Show on screen](#show-on-screen) · [Variables and values](#variables-and-values) · [Math](#math) · [Text](#text) · [Ask the user](#ask-the-user) · [Conditions](#conditions) · [Loops](#loops) · [Lists](#lists) · [Functions](#functions) · [Files](#files) · [Import another file](#import-another-file) · [Handle errors](#handle-errors) · [Time and music](#time-and-music) · [Keyboard](#keyboard) · [Stop and clear](#stop-and-clear)
 
 ## General rules
 
@@ -856,6 +856,70 @@ Unlike `wait`, here `1s` can be written together. A number with no unit counts a
 
 > [!NOTE]
 > Notes follow the Safira sound switch. With sound off, the program still waits for each note, but nothing plays. See [[Themes, languages and sounds|Themes-Languages-and-Sounds]].
+
+## Keyboard
+
+A program can react to keys while it runs, which makes games possible. These are conditions, so they work with `if`, `while`, `and` and `or`.
+
+> [!IMPORTANT]
+> **Click the output area first.** A program only hears the keys while that area has the focus, so typing in the editor never reaches it. While the program listens and the area has no focus, a button reminds you. On a phone, arrows and Enter appear on the screen.
+
+| Word | True when |
+|---|---|
+| `press` | The key went down. Once per press |
+| `hold` | The key is down right now, for as long as it stays down |
+| `release` | The key went up. Once per release |
+
+```python
+if press Enter then show "You pressed Enter"
+```
+
+Check keys inside a loop, with a short `wait`, so the program keeps listening:
+
+<!-- safira: skip -->
+```python
+x = 0
+
+while true {
+    if press Esc then interrupt
+    if hold Right then x = x + 1
+    if press Up or press W then show "Jump!"
+
+    on release Enter {
+        show "Released at " + x
+    }
+
+    wait 30 ms
+}
+```
+
+`on release Enter {` is the same as `if release Enter then {`, and `on press` works too.
+
+### Naming the keys
+
+Case never matters: `Enter`, `enter` and `ENTER` are the same key, and so are `A` and `a`.
+
+| Key | Names |
+|---|---|
+| Arrows | `Up`, `Down`, `Left`, `Right`, `ArrowUp`, `ArrowDown`, `ArrowLeft`, `ArrowRight`, and in Portuguese `Cima`, `Baixo`, `Esquerda`, `Direita`, `pra cima` |
+| Others | `Enter`, `Space`, `Esc`, `Tab`, `Shift`, `Ctrl`, `Alt`, `Backspace`, `Delete` |
+| Letters and digits | `A`, `w`, `7` |
+| Combinations | `Shift+Enter`, `Ctrl+S` |
+
+The key can also come from a text or a variable:
+
+<!-- safira: skip -->
+```python
+jump_key = "Space"
+
+if press jump_key then show "Jump!"
+if press "Shift+Enter" then show "Sent"
+```
+
+A name that is no key gives the error `The key 'banana' does not exist`. See a complete game in the **Mini RPG**, in the **Examples** menu.
+
+> [!NOTE]
+> Keys arrived in version 1.1.0.
 
 ## Stop and clear
 

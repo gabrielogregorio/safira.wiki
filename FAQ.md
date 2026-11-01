@@ -64,6 +64,13 @@ That is not the goal. It was made for a first contact with programming. With no 
 </details>
 
 <details>
+<summary><b>Can I make a game?</b></summary>
+
+Yes. Programs can read the keyboard. Open **Mini RPG** in the **Examples** menu, click the output and play. See [Keyboard](Language-Guide#keyboard).
+
+</details>
+
+<details>
 <summary><b>Can I save a file to my computer?</b></summary>
 
 Programs do not reach the disk. You can download: right click the file > **Download**, or export the project as a `.zip`.

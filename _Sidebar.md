@@ -20,6 +20,7 @@
   * [[Files|Language-Guide#files]]
   * [[Handle errors|Language-Guide#handle-errors]]
   * [[Time and music|Language-Guide#time-and-music]]
+  * [[Keyboard|Language-Guide#keyboard]]
 * [[Commands by language|Commands-by-Language]]
 * [[Recipes|Recipes]]
 * [[Common errors|Common-Errors]]
