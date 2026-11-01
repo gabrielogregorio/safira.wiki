@@ -12,6 +12,7 @@ Commands that are easy to miss, each with a fun program in the **Examples** menu
 | ✍️ Math in words | `plus`, `minus`, `multiplied by`, `divided by`, `elevated by`, `receives parameters`, `passing parameters`, `type of` |
 | 🦘 Super jump | `hold`, `on release`, `increase` |
 | ⚔️ Mini RPG | `press`, functions, lists and a whole game |
+| 🦖 Dinosaur | `press`, `wait` with a variable and a game that speeds up |
 
 ## Crystal ball
 

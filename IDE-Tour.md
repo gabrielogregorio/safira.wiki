@@ -52,7 +52,7 @@ Opens a short example as a new file in the project. There are 21, one per concep
 
 ### Examples
 
-Opens a ready-made program as a new file. There are 29, like Mini RPG, Crystal ball and Liftoff, plus songs: Sapphire Sky, Oh! Susanna, Malagueña, Mo Li Hua, Sakura Sakura and the opening of Asa Branca.
+Opens a ready-made program as a new file. There are 30, like Dinosaur, Mini RPG, Crystal ball and Liftoff, plus songs: Sapphire Sky, Oh! Susanna, Malagueña, Mo Li Hua, Sakura Sakura and the opening of Asa Branca.
 
 ![The Examples menu open, with the ready-made programs](images/menu-examples.png)
 

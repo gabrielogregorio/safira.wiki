@@ -66,7 +66,7 @@ That is not the goal. It was made for a first contact with programming. With no 
 <details>
 <summary><b>Can I make a game?</b></summary>
 
-Yes. Programs can read the keyboard. Open **Mini RPG** in the **Examples** menu, click the output and play. See [Keyboard](Language-Guide#keyboard).
+Yes. Programs can read the keyboard. Open **Dinosaur** or **Mini RPG** in the **Examples** menu, click the output and play. See [Keyboard](Language-Guide#keyboard).
 
 </details>
 
