@@ -52,7 +52,7 @@ Opens a short example as a new file in the project. There are 21, one per concep
 
 ### Examples
 
-Opens a ready-made program as a new file. There are 20, like Traffic light, Race start lights and Paint calculator, plus songs: Sapphire Sky, Oh! Susanna, Malagueña, Mo Li Hua, Sakura Sakura and the opening of Asa Branca.
+Opens a ready-made program as a new file. There are 21, like Liftoff, Race start lights and Traffic light, plus songs: Sapphire Sky, Oh! Susanna, Malagueña, Mo Li Hua, Sakura Sakura and the opening of Asa Branca.
 
 ![The Examples menu open, with the ready-made programs](images/menu-examples.png)
 
