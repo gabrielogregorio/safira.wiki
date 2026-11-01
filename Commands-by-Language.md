@@ -165,6 +165,7 @@ The table shows the main form of each command. Most commands accept other phrase
 | English | Português | Español | 简体中文 | 日本語 |
 |---|---|---|---|---|
 | `repeat ... times` | `repita ... vezes` | `repetir ... veces` | `重复 ... 次` | `繰り返す ... 回` |
+| `repeat forever` | `repita pra sempre` | `repetir para siempre` | `永远重复` | `ずっと繰り返す` |
 | `while` | `enquanto` | `mientras` | `当` | `条件ループ` |
 | `for each ... from ... to` | `para cada ... de ... até` | `para cada ... desde ... hasta` | `对于 ... 从 ... 到` | `数える ... を ... から` |
 | `scroll through ... assigning in` | `percorra ... atribuindo em` | `desplazar ... asignando en` | `遍历 ... 放入` | `順番に ... 取り出す` |

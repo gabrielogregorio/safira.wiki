@@ -488,6 +488,32 @@ Go!
 > [!CAUTION]
 > If the condition never becomes false, the program never ends. Press the red stop button: it always works.
 
+### Forever
+
+`repeat forever` runs until something stops it, which is the usual shape of a game or an animation. `loop forever` and `forever` work too, and in Portuguese `repita pra sempre`, `repita para sempre` and `para sempre`.
+
+```python
+turn = 0
+
+repeat forever {
+    turn = turn + 1
+    if turn == 3 then break
+    show turn
+}
+
+show "Done"
+```
+
+Output:
+
+```text
+1
+2
+Done
+```
+
+Use `break`, `interrupt` or the red stop button to leave. Inside a game, add a short `wait`, or the program uses the whole processor. `repeat forever` arrived in version 1.1.0.
+
 ### Counting from one number to another
 
 The count includes both numbers and works forwards and backwards. `for` alone also works, as in `for i from 1 to 3`:
