@@ -204,5 +204,6 @@ The table shows the main form of each command. Most commands accept other phrase
 | `play ... for` | `toque ... por` | `tocar ... por` | `播放 ... 持续` | `鳴らす ... 長さ` |
 | `clear` | `limpe a tela` | `limpiar la pantalla` | `清屏` | `画面消去` |
 | `interrupt` | `interrompa` | `interrumpir` | `结束程序` | `プログラム終了` |
+| `do nothing` | `não faça nada` | `no hagas nada` | `什么都不做` | `何もしない` |
 
 Inside the IDE, the full list is in **Help > Available commands**. This table comes from the dictionary used by the automated tests, which run each command in each language.

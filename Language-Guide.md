@@ -863,6 +863,7 @@ Unlike `wait`, here `1s` can be written together. A number with no unit counts a
 |---|---|
 | `clear` | Erases the output. Good for animations |
 | `interrupt` | Ends the program at once |
+| `do nothing` | Nothing. Useful for a path of a condition that needs no action |
 
 ```python
 show "This disappears"
@@ -880,3 +881,26 @@ This stays
 
 > [!NOTE]
 > `interrupt` ends everything, without running even the `finally` of a `try`.
+
+### Do nothing
+
+```python
+points = 5
+
+if points is greater than 3 then {
+    do nothing
+} else {
+    show "Keep trying"
+}
+
+show "Done"
+```
+
+Output:
+
+```text
+Done
+```
+
+> [!NOTE]
+> `do nothing` comes after version 1.0.0. In Portuguese it is `não faça nada`, and in Spanish `no hagas nada`.
