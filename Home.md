@@ -10,7 +10,9 @@ A natural language programming language and an IDE that runs in the browser, wit
 
 </div>
 
-![The Safira IDE with a program on the left, the output on the right and the variables table below it](images/ide.png)
+![A race start program being typed in plain English: five red lights come on one by one, then a green GO appears with the podium](images/race-start.gif)
+
+The program above beeps on each light. A GIF has no sound, so copy it from [[Race start lights|Recipes#race-start-lights]] to hear it.
 
 ## The problem Safira solves
 

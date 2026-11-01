@@ -120,6 +120,7 @@ The table shows the main form of each command. Most commands accept other phrase
 | `inserting` | `inserindo` | `insertando` | `填入` | `埋め込み` |
 | `receives` | `recebe` | `recibe` | `设为` | `は` |
 | `what the user types` | `o que o usuário digitar` | `lo que escribe el usuario` | `输入` | `入力` |
+| `save the answer in` | `guarde a resposta em` | `guarda la respuesta en` | `保存回答到` | `回答を保存` |
 | `the number that the user enters` | `o número que o usuário digitar` | `el número que ingresa el usuario` | `输入数字` | `数字入力` |
 
 ### Conditions

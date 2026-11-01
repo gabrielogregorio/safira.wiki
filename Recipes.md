@@ -2,7 +2,55 @@
 
 Short programs to copy, run and change. Each one solves a real problem using what is in the [[Language guide|Language-Guide]]. The IDE has 34 more in the **Examples** menu.
 
-**On this page:** [Calculator](#calculator) · [Class average](#class-average) · [Times table](#times-table) · [Odd or even](#odd-or-even) · [Guessing game](#guessing-game) · [Raffle](#raffle) · [Traffic light](#traffic-light) · [To-do list in a file](#to-do-list-in-a-file) · [Music](#music) · [Your own library](#your-own-library)
+**On this page:** [Race start lights](#race-start-lights) · [Calculator](#calculator) · [Class average](#class-average) · [Times table](#times-table) · [Odd or even](#odd-or-even) · [Guessing game](#guessing-game) · [Raffle](#raffle) · [Traffic light](#traffic-light) · [To-do list in a file](#to-do-list-in-a-file) · [Music](#music) · [Your own library](#your-own-library)
+
+## Race start lights
+
+Five red lights, a random hold, then green. It uses most of the language: variables, input, a function, a loop, a condition, a random number, sound, color and a list.
+
+<!-- safira: input "Ana" -->
+```python
+# 🏁 Race start lights
+show "Driver name?"
+driver = what the user types
+lamps = ""
+
+function light() {
+    lamps = lamps + "🔴"
+    clear
+    show lamps
+    play C for 300ms
+    wait 1 second
+}
+
+repeat 5 times {
+    light()
+}
+
+hold = a random number between 1 and 3
+wait hold seconds
+clear
+
+if hold is greater than 2 then show "Long wait!"
+show "🟢 GO, " + driver + "!" in color green
+play C5, E5, G5 for 200ms
+
+list of podium receive "Max", "Lia"
+add driver at the start of the list of podium
+
+scroll through the list of podium assigning in car {
+    show "🏆 " + car
+}
+```
+
+Output at the end, with `Ana`:
+
+```text
+🟢 GO, Ana!
+🏆 Ana
+🏆 Max
+🏆 Lia
+```
 
 ## Calculator
 

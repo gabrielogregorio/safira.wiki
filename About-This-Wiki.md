@@ -70,7 +70,7 @@ They live in `images/`, always with alternative text:
 ```
 
 - Prefer PNG for screens and a short GIF to show movement.
-- Keep GIFs under 15 seconds and 1 MB. Use few colors and no dithering.
+- Keep GIFs short and under 1 MB. Use few colors and no dithering.
 - Record the image again when the screen changes. An old image misleads more than no image.
 
 ### Features used here

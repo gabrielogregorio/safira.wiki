@@ -306,6 +306,7 @@ Line two
 |---|---|
 | Text | `name = what the user types` |
 | A number | `age = the number that the user enters` |
+| Text, as a sentence | `save the answer in name` |
 
 <!-- safira: input "Ana" "30" -->
 ```python
@@ -323,6 +324,25 @@ Name?
 Age?
 Ana will be 31
 ```
+
+`save the answer in` reads like speech and puts what is typed in the variable:
+
+<!-- safira: input "7" -->
+```python
+show "What is your grade?"
+save the answer in grade
+show "Grade: " + grade
+```
+
+With `7`:
+
+```text
+What is your grade?
+Grade: 7
+```
+
+> [!NOTE]
+> `save the answer in` comes after version 1.0.0. It gives you text, like `what the user types`.
 
 > [!WARNING]
 > `what the user types` always gives you text. If you add to it, `"5" + 1` becomes `51`. To do math, ask for `the number that the user enters`.
