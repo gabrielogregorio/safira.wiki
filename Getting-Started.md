@@ -163,6 +163,6 @@ The `while` repeats the block until the condition stops being true.
 ## Next steps
 
 1. Take [[Lesson mode|Lesson-Mode]], which checks your answers.
-2. Open the **Learn** and **Examples** menus in the IDE: there are 43 programs to read and change, including songs.
+2. Open the **Learn** and **Examples** menus in the IDE: there are 50 programs to read and change, including songs.
 3. Use the [[Language guide|Language-Guide]] when you need a new command.
 4. If a red message appears, see [[Common errors|Common-Errors]].

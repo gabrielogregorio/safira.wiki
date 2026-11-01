@@ -23,6 +23,7 @@
   * [[Keyboard|Language-Guide#keyboard]]
 * [[Commands by language|Commands-by-Language]]
 * [[Recipes|Recipes]]
+* [[Hidden gems|Hidden-Gems]]
 * [[Common errors|Common-Errors]]
 
 #### 🖥️ Use the IDE

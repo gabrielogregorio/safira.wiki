@@ -45,6 +45,7 @@ Ana is an adult
 | 🐱 Follow a guided tutorial | [Lesson mode](Lesson-Mode) |
 | 📖 Look up a command | [Language guide](Language-Guide) |
 | 🧪 Copy a ready-made program | [Recipes](Recipes) |
+| 💎 Discover the commands people miss | [Hidden gems](Hidden-Gems) |
 | 🩹 Understand an error | [Common errors](Common-Errors) |
 | 🛠️ Run the project or contribute | [Running locally](Running-Locally) |
 

@@ -1,6 +1,6 @@
 # Recipes
 
-Short programs to copy, run and change. Each one solves a real problem using what is in the [[Language guide|Language-Guide]]. The IDE has 43 more in the **Learn** and **Examples** menus, including songs like Sakura Sakura and Oh! Susanna.
+Short programs to copy, run and change. Each one solves a real problem using what is in the [[Language guide|Language-Guide]]. The IDE has 50 more in the **Learn** and **Examples** menus, including songs like Sakura Sakura and Oh! Susanna.
 
 **On this page:** [Race start lights](#race-start-lights) · [Calculator](#calculator) · [Class average](#class-average) · [Times table](#times-table) · [Odd or even](#odd-or-even) · [Guessing game](#guessing-game) · [Raffle](#raffle) · [Traffic light](#traffic-light) · [To-do list in a file](#to-do-list-in-a-file) · [Music](#music) · [Your own library](#your-own-library)
 

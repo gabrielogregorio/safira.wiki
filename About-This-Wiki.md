@@ -21,7 +21,7 @@ Each page serves one need, following the [Diátaxis](https://diataxis.fr/) metho
 | Kind | Serves to | Pages |
 |---|---|---|
 | **Tutorial** | Learn by doing | [Getting started](Getting-Started), [Lesson mode](Lesson-Mode), [Running locally](Running-Locally) |
-| **How-to** | Reach a goal | [Projects and files](Projects-and-Files), [Debugging](Debugging), [Recipes](Recipes), [Common errors](Common-Errors), [Contributing](Contributing) |
+| **How-to** | Reach a goal | [Projects and files](Projects-and-Files), [Debugging](Debugging), [Recipes](Recipes), [Hidden gems](Hidden-Gems), [Common errors](Common-Errors), [Contributing](Contributing) |
 | **Reference** | Look up a fact | [Language guide](Language-Guide), [Commands by language](Commands-by-Language), [IDE tour](IDE-Tour) |
 | **Explanation** | Understand why | [How Safira works](How-Safira-Works), [Compatibility](Compatibility), [Project origins](Project-Origins) |
 
