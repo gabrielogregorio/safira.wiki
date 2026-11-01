@@ -9,7 +9,7 @@ Commands that are easy to miss, each with a fun program in the **Examples** menu
 | 🎒 Adventurer's backpack | `list of ... with 3 positions`, `at the start of`, `remove`, `have`, `the size of the list of`, `do nothing` |
 | 🏴‍☠️ Pirate's chest | `try`, `except`, `if it doesn't go wrong`, `finally` |
 | 💣 Self-destructing letter | `the file ... exists`, `overwrite`, `delete the file` |
-| 🗣️ Talking calculator | `plus`, `minus`, `multiplied by`, `divided by`, `elevated by`, `receives parameters`, `passing parameters`, `type of` |
+| ✍️ Math in words | `plus`, `minus`, `multiplied by`, `divided by`, `elevated by`, `receives parameters`, `passing parameters`, `type of` |
 | 🦘 Super jump | `hold`, `on release`, `increase` |
 | ⚔️ Mini RPG | `press`, functions, lists and a whole game |
 
@@ -72,7 +72,7 @@ Each pirate gets 5
 🦜 The sharing is over!
 ```
 
-## Talking calculator
+## Math in words
 
 Math can be written in words, and functions can too, with no parentheses:
 
