@@ -132,7 +132,7 @@ After a run, or during a pause, the table lists name, value and type. Use **Sear
 
 ## On a phone
 
-The IDE becomes one screen at a time, with buttons to switch between **Files**, **Code**, **Output** and **Variables**. Buttons are at least 44 pixels.
+The IDE becomes one screen at a time, with buttons to switch between **Files**, **Code**, **Output** and **Variables**. Buttons are at least 44 pixels. Opening a file, an example or a tab goes straight to **Code**, and the **a** button shrinks the code down to size 12.
 
 | Home screen | IDE |
 |---|---|

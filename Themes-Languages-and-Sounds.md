@@ -45,7 +45,7 @@ The language accepts every language all the time. See [[Commands by language|Com
 | Interface | Istok Web, always |
 | Code | JetBrains Mono, or Istok Web in **Interface > Code font** |
 
-The **A** and **a** buttons change the code font size, from 10 to 32.
+The **A** and **a** buttons change the code font size, from 10 to 32, or from 12 on a phone.
 
 ## Sounds
 
