@@ -902,9 +902,11 @@ Case never matters: `Enter`, `enter` and `ENTER` are the same key, and so are `A
 | Key | Names |
 |---|---|
 | Arrows | `Up`, `Down`, `Left`, `Right`, `ArrowUp`, `ArrowDown`, `ArrowLeft`, `ArrowRight`, and in Portuguese `Cima`, `Baixo`, `Esquerda`, `Direita`, `pra cima` |
-| Others | `Enter`, `Space`, `Esc`, `Tab`, `Shift`, `Ctrl`, `Alt`, `Backspace`, `Delete` |
+| Others | `Enter`, `Space`, `Esc`, `Tab`, `Shift`, `Alt`, `Backspace`, `Delete` |
 | Letters and digits | `A`, `w`, `7` |
-| Combinations | `Shift+Enter`, `Ctrl+S` |
+| Combinations | `Shift+Enter`, `Shift+A` |
+
+Combinations with <kbd>Ctrl</kbd> never reach a program: they stay with the browser, so shortcuts like reload keep working.
 
 The key can also come from a text or a variable:
 
