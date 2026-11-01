@@ -9,7 +9,7 @@ A reference for the editing screen: what each part, menu and shortcut does.
 | Part | Where | What it is for |
 |---|---|---|
 | **Back to projects** | Top left corner | Returns to the home screen |
-| **Menu** | Top | File, Run, Examples, Interface and Help |
+| **Menu** | Top | File, Run, Learn, Examples, Interface and Help |
 | **Run and stop** | Top right corner | Green button runs, red button stops |
 | **Tabs** | Below the menu | Open files |
 | **A and a** | Beside the suggestions | Increase and decrease the code font |
@@ -46,11 +46,15 @@ Panels can be resized: drag the dividers with the mouse, or focus one and use th
 
 How to use each one: [[Debugging|Debugging]].
 
+### Learn
+
+Opens a short example as a new file in the project. There are 21, one per concept, like Variables, Lists and Handle errors.
+
 ### Examples
 
-Opens a program as a new file in the project. **Learn** has 21 examples, one per concept. **Programs** has 13 ready ones, like Traffic light, Christmas and Paint calculator.
+Opens a ready-made program as a new file. There are 20, like Traffic light, Race start lights and Paint calculator, plus songs: Sapphire Sky, Oh! Susanna, Malagueña, Mo Li Hua, Sakura Sakura and the opening of Asa Branca.
 
-![The Examples menu open, with the Learn list](images/menu-examples.png)
+![The Examples menu open, with the ready-made programs](images/menu-examples.png)
 
 ### Interface
 

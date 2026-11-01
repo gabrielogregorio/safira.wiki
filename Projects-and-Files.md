@@ -7,7 +7,7 @@ How to create, organize and move your work. A **project** is a set of virtual fi
 ## Create a project
 
 1. On the home screen, click **Create project**.
-2. If you want, give it a name and pick one of the 34 examples.
+2. If you want, give it a name and pick one of the 41 examples.
 3. Click **Go ahead**.
 
 Everything is optional. Without a name, the project is called **New project**, and the first file is `main.safira`.
@@ -78,4 +78,4 @@ On the home screen, click **Delete** and confirm. There is no trash: export firs
 
 ## Hidden version
 
-Every script keeps the language version on a hidden first line, like `#safira 1.0`. You don't need to handle it. See [[Compatibility|Compatibility]].
+Every script keeps the language version on a hidden first line, like `#safira 1.1`. You don't need to handle it. See [[Compatibility|Compatibility]].

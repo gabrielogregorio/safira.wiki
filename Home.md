@@ -53,7 +53,7 @@ Ana is an adult
 - **Five languages in one:** English, Portuguese, Spanish, Simplified Chinese and Japanese. A script can mix all of them. See [[Commands by language|Commands-by-Language]].
 - **A complete IDE:** suggestions with Tab, breakpoints, line by line execution and a variables inspector. See [[IDE tour|IDE-Tour]].
 - **Projects with virtual files and folders**, saved as you type, with `.zip` export. See [[Projects and files|Projects-and-Files]].
-- **Lesson mode:** 13 short lessons and a cat teacher with little patience. See [[Lesson mode|Lesson-Mode]].
+- **Lesson mode:** 14 short lessons and a cat teacher with little patience. See [[Lesson mode|Lesson-Mode]].
 - **Seven accessibility modes**, for color blindness, low vision, light sensitivity and motion. See [[Accessibility|Accessibility]].
 - **Works on a phone**, with separate panels and large buttons.
 
@@ -66,4 +66,4 @@ Ana is an adult
 
 ## About this wiki
 
-This wiki explains how to **use** Safira and describes version **1.0.0**. For internals, the repository has the [README](https://github.com/gabrielogregorio/safira#readme) and the [`docs/`](https://github.com/gabrielogregorio/safira/tree/main/docs) folder. Editing rules are in [[About this wiki|About-This-Wiki]].
+This wiki explains how to **use** Safira and describes version **1.1.0**. For internals, the repository has the [README](https://github.com/gabrielogregorio/safira#readme) and the [`docs/`](https://github.com/gabrielogregorio/safira/tree/main/docs) folder. Editing rules are in [[About this wiki|About-This-Wiki]].

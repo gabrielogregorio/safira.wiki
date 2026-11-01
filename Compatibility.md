@@ -7,7 +7,7 @@ Old scripts keep running. This page explains how Safira handles versions and wha
 Every script keeps the language version on the first line:
 
 ```python
-#safira 1.0
+#safira 1.1
 show "Hello"
 ```
 
@@ -21,7 +21,8 @@ The editor hides this line. You only hear about it if the version is not support
 
 | Version in the script | Status |
 |---|---|
-| `#safira 1.0` | Current |
+| `#safira 1.1` | Current |
+| `#safira 1.0` | Supported |
 | `#safira 0.9` | Supported. This is the version of the examples and lessons |
 | `#safira 0.38` | Supported. This is the last Python version |
 | No line | Treated as `0.38` |

@@ -342,7 +342,7 @@ Grade: 7
 ```
 
 > [!NOTE]
-> `save the answer in` comes after version 1.0.0. It gives you text, like `what the user types`.
+> `save the answer in` arrived in version 1.1.0. It gives you text, like `what the user types`.
 
 The sentence accepts natural variations:
 
@@ -903,4 +903,4 @@ Done
 ```
 
 > [!NOTE]
-> `do nothing` comes after version 1.0.0. In Portuguese it is `não faça nada`, and in Spanish `no hagas nada`.
+> `do nothing` arrived in version 1.1.0. In Portuguese it is `não faça nada`, and in Spanish `no hagas nada`.

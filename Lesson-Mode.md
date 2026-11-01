@@ -1,6 +1,6 @@
 # Lesson mode
 
-Lesson mode is a short tutorial inside the IDE. There are **13 lessons and 26 steps**: each lesson shows a ready program for you to run, then sets a challenge. Safira checks your answer by itself.
+Lesson mode is a short tutorial inside the IDE. There are **14 lessons and 28 steps**: each lesson shows a ready program for you to run, then sets a challenge. Safira checks your answer by itself.
 
 ![The cat teacher introduces the lesson, points at the code and leads to the run button](images/lesson-mode.gif)
 
@@ -47,6 +47,7 @@ The code does the teaching: the comments, the lines with `#`, explain each thing
 | 11 | Shout | Upper case |
 | 12 | Shopping list | Lists and `scroll through` |
 | 13 | Diary | Virtual files |
+| 14 | Color and sound | `in color` and `play` |
 
 ## What happens in a challenge
 
@@ -73,5 +74,5 @@ There is only one way to bring the cat back: **Delete everything**, which also d
 ## Next steps
 
 - Continue with the [[Recipes|Recipes]].
-- Open the **Examples** menu and change the programs.
+- Open the **Examples** menu, listen to the songs and change them.
 - Look things up in the [[Language guide|Language-Guide]].

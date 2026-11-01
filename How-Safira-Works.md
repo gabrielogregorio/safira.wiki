@@ -110,4 +110,3 @@ The full list is in [Known gaps](https://github.com/gabrielogregorio/safira/blob
 
 - Content in the five languages loads at once, which weighs on the bundle.
 - `localStorage` does not promise a disk write at the moment of a power cut.
-- Previews are not removed from `gh-pages` when a pull request closes.

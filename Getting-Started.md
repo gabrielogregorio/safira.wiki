@@ -107,7 +107,24 @@ Output:
 💎
 ```
 
-## 7. Put it all together
+## 7. Add color and sound
+
+Put `in color` after the text, and use `play` to play a note. Check that the Safira sound is on, with the speaker icon or **Interface > Sound**.
+
+```python
+show "Well done!" in color green
+play C, E, G for 300ms
+```
+
+The text appears in green, and you hear three notes:
+
+```text
+Well done!
+```
+
+`C` is the note Do, `D` is Re, `E` is Mi, and so on. The time says how long each note lasts.
+
+## 8. Put it all together
 
 Here is a small game. Write it, run it and try to get it right:
 
@@ -141,10 +158,11 @@ The `while` repeats the block until the condition stops being true.
 - [x] Ask with `what the user types`
 - [x] Decide with `if` and `else`
 - [x] Repeat with `repeat` and `while`
+- [x] Use color with `in color` and sound with `play`
 
 ## Next steps
 
 1. Take [[Lesson mode|Lesson-Mode]], which checks your answers.
-2. Open the **Examples** menu in the IDE: there are 34 programs to read and change.
+2. Open the **Learn** and **Examples** menus in the IDE: there are 41 programs to read and change, including songs.
 3. Use the [[Language guide|Language-Guide]] when you need a new command.
 4. If a red message appears, see [[Common errors|Common-Errors]].
