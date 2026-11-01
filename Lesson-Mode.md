@@ -8,11 +8,13 @@ Lesson mode is a short tutorial inside the IDE. There are **14 lessons and 28 st
 
 1. Open a project.
 2. In the **Help** menu, choose **Lesson mode**.
-3. The cat appears, and a lesson bar takes the place of the file tabs.
+3. The cat appears, and a lesson bar takes the place of the file tabs. A **Lesson mode** switch appears beside **Smart suggestions**: turn it off to leave.
 
 The bar has the lesson selector, the step numbers and the previous and next buttons. Your progress shows at the bottom of the screen.
 
-![Lesson bar at the top, the cat saying it will teach you and the stone on the floor](images/lesson-mode.png)
+On a phone, the lessons appear as numbered pages at the bottom of the screen, six at a time, and the arrows turn the pages. The bar at the top shows the title of the lesson.
+
+![Lesson bar at the top, with the Lesson mode switch, and the cat saying it will teach you](images/lesson-mode.png)
 
 ## How each lesson works
 
@@ -59,10 +61,6 @@ When you run it, Safira runs your program with hidden inputs and checks the resu
 - **If you get stuck**, the lesson list stays free. You can jump to any lesson.
 
 Each step is a real file in the project's `lessons` folder. Saving, breakpoints and the inspector work as in any file. Your progress is kept, even if you change language.
-
-## The stone
-
-There is a stone on the floor, at the bottom of the screen. Drag it and the cat runs to the opposite side. He stays away while you hold it. Drop the stone on the floor and he comes back to where he stopped.
 
 ## The end
 

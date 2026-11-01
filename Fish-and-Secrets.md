@@ -51,7 +51,7 @@ The gear on the home screen has a **Data** section with **Delete everything**. A
 
 ## The cat
 
-The teacher in [[Lesson mode|Lesson-Mode]] is a therian with rabbit ears, a giant hand and a spaceship instead of feet. Drag the stone off the floor to see what he fears.
+The teacher in [[Lesson mode|Lesson-Mode]] is a therian with rabbit ears, a giant hand and a spaceship instead of feet.
 
 ## The console
 
