@@ -344,6 +344,16 @@ Grade: 7
 > [!NOTE]
 > `save the answer in` comes after version 1.0.0. It gives you text, like `what the user types`.
 
+The sentence accepts natural variations:
+
+| Part | English | Português | Español |
+|---|---|---|---|
+| Verb | `save`, `store`, `keep`, `put` | `guarde`, `guarda`, `salve`, `salva`, `armazene`, `coloque`, `anote`, or `guardar`, `salvar`, `armazenar`, `colocar`, `anotar` | `guarda`, `guarde`, `guardar`, `salva`, `salvar` |
+| What | `the answer`, `answer`, `the response`, `response`, `what the user types` | `a resposta`, `resposta`, `a resposta do usuário`, `o que o usuário digitar`, `o que for digitado` | `la respuesta`, `respuesta`, `lo que escribe el usuario` |
+| Where | `in`, `to`, `into`, `as`, `in the variable` | `em`, `na`, `no`, `na variável` | `en`, `en la`, `en el`, `en la variable` |
+
+Any combination works: `put the response into grade`, `salve o que o usuário digitar na nota`. The IDE only suggests the main form.
+
 > [!WARNING]
 > `what the user types` always gives you text. If you add to it, `"5" + 1` becomes `51`. To do math, ask for `the number that the user enters`.
 
