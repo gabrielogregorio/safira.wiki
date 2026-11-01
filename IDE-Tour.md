@@ -138,7 +138,7 @@ The IDE becomes one screen at a time, with buttons to switch between **Files**, 
 |---|---|
 | <img src="images/phone-home.png" alt="Home screen on a phone, with large buttons" width="260"> | <img src="images/phone-ide.png" alt="IDE on a phone, showing the panel buttons" width="260"> |
 
-A long press on a file opens the same menu as the right click.
+The ⋮ button of each file and folder opens the same menu as the right click, and so does a long press.
 
 ## Addresses
 

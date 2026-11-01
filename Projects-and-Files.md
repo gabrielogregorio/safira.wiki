@@ -41,7 +41,7 @@ Programs create files too. A `create the file "data/notes.txt"` makes the folder
 
 ## Organize
 
-The right click, or a long press on a phone, opens the actions of an item:
+The right click, the ⋮ button of the row, or a long press on a phone opens the actions of an item:
 
 ![Right click menu with Rename, Move, Download and Delete](images/files.png)
 
