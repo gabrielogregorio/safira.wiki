@@ -1,0 +1,1 @@
+This wiki describes **Safira 1.0.0**. · [Open Safira](https://gabrielogregorio.github.io/safira/) · [Repository](https://github.com/gabrielogregorio/safira) · [Report a problem](https://github.com/gabrielogregorio/safira/issues/new/choose) · [[How to edit|About-This-Wiki]]
