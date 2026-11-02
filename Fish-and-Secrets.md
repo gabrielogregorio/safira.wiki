@@ -42,6 +42,8 @@ The aquarium and the globe follow the climate of the sky and work full screen. T
 - Aquarium: <https://gabrielogregorio.github.io/safira/#/aquarium>
 - Globe: <https://gabrielogregorio.github.io/safira/#/globe>
 
+After 5 seconds without moving or clicking the mouse, the buttons and the pointer leave the screen. Move or click to bring them back.
+
 ## Delete everything
 
 The gear on the home screen has a **Data** section with **Delete everything**. After you confirm, a finger snap turns the screen to dust. Everything goes black and the site is reborn slowly, with no data.
